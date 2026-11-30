@@ -1,3 +1,4 @@
+'''Епифанов Игорь ЭФБО-10-24'''
 import os
 import socket
 
